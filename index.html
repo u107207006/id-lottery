@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ID Lottery 人民做主｜Let the People Decide｜El Pueblo Decide</title>
+  <title>ID Lottery 人民做主｜Let the People Decide｜El Pueblo Decide｜市民が主役</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -21,14 +21,14 @@
 
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "Noto Sans JP", "PingFang TC", "Microsoft JhengHei", sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.85;
     }
 
     .container {
-      max-width: 780px;
+      max-width: 820px;
       margin: 0 auto;
       padding: 40px 20px 64px;
     }
@@ -98,7 +98,7 @@
 
     .card h2 {
       margin-top: 0;
-      font-size: 1.15rem;
+      font-size: 1.2rem;
       color: var(--accent);
       border-bottom: 1px solid var(--border);
       padding-bottom: 10px;
@@ -124,11 +124,98 @@
     .manifesto-end {
       font-weight: 600;
       font-size: 1.05rem;
-      margin: 0;
+      margin: 0 0 24px;
     }
 
     .manifesto-end p {
       margin: 6px 0;
+    }
+
+    /* Q&A Accordion */
+    .qa-box {
+      margin-top: 20px;
+      border-top: 1px dashed var(--border);
+      padding-top: 18px;
+    }
+
+    .qa-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin: 0 0 12px;
+    }
+
+    details {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+    }
+
+    details summary {
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--text);
+      outline: none;
+    }
+
+    details[open] summary {
+      margin-bottom: 8px;
+      color: var(--accent);
+    }
+
+    details p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    /* QR Code Card */
+    .qr-card {
+      text-align: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 20px;
+      margin-top: 32px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+
+    .qr-card h2 {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+      color: var(--text);
+    }
+
+    .qr-card p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .qr-card img {
+      width: 200px;
+      height: 200px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px;
+      background: #fff;
+    }
+
+    .qr-url {
+      display: block;
+      margin-top: 12px;
+      font-size: 0.9rem;
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+      font-weight: 600;
+    }
+
+    .qr-url:hover {
+      text-decoration: underline;
     }
 
     .hidden {
@@ -164,6 +251,7 @@
       <button class="lang-btn" data-target="zh">繁體中文</button>
       <button class="lang-btn" data-target="en">English</button>
       <button class="lang-btn" data-target="es">Español</button>
+      <button class="lang-btn" data-target="ja">日本語</button>
     </nav>
 
     <!-- 繁體中文版 -->
@@ -179,6 +267,18 @@
         <p>所以，為了人類更幸福的生活，不要政黨，不選政黨。</p>
         <p>ID Lottery 人民做主，國民法官概念。</p>
         <p>選人民，相信你自己，你比任何政客都強、都好、都優秀。</p>
+      </div>
+      <div class="qa-box">
+        <div class="qa-title">常見問答 Q&A</div>
+        <details>
+          <summary>Q1：抽籤民主（ID Lottery）怎麼運作？</summary>
+          <p>透過公開、透明、不可竄改的隨機抽籤機制，從全體合格公民中抽出代表（組成類似「公民議會」的決策小組）。參與者在獲得多元、中立的專業資訊後進行充分討論，共同做出決策。任期結束後即回歸平民身分，沒有連任壓力，也不必受政黨或財團擺布。</p>
+        </details>
+        <details>
+          <summary>Q2：這跟台灣的「國民法官」有什麼異同？</summary>
+          <p><strong>相同點：</strong>兩者都以「隨機抽籤」選出沒有專業頭銜、也沒有政治包袱的普通人，相信一般市民的常識與良知。</p>
+          <p><strong>不同點：</strong>國民法官主要參與「司法審判」，協助決定個案的刑責與正義；ID Lottery 則將這個精神延伸到「公共政策與治理」，讓真正承擔生活後果的人民，能直接參與重要社會議題的決策。</p>
+        </details>
       </div>
     </section>
 
@@ -196,6 +296,18 @@
         <p>ID Lottery—let the people decide, inspired by the Citizen Judge concept.</p>
         <p>Choose the people. Believe in yourself. You are stronger, better, and far more capable than any politician.</p>
       </div>
+      <div class="qa-box">
+        <div class="qa-title">Frequently Asked Questions (Q&A)</div>
+        <details>
+          <summary>Q1: How does Sortition (ID Lottery) work?</summary>
+          <p>Through a transparent, verifiable random lottery, representatives are selected from all eligible citizens to form a deliberative body (similar to a Citizens' Assembly). They review balanced, neutral expert information, discuss openly, and decide together. After their term ends, they return to ordinary life—free from re-election pressure, political parties, or corporate donors.</p>
+        </details>
+        <details>
+          <summary>Q2: How is it similar to or different from Taiwan's Citizen Judge system?</summary>
+          <p><strong>Similarity:</strong> Both randomly select ordinary citizens without political baggage, trusting their everyday common sense and conscience.</p>
+          <p><strong>Difference:</strong> Citizen Judges focus on judicial trials for individual cases, whereas the ID Lottery extends that same civic spirit to public policy and governance—allowing the people who live with the outcomes to shape major decisions directly.</p>
+        </details>
+      </div>
     </section>
 
     <!-- Versión en Español -->
@@ -212,7 +324,60 @@
         <p>Lotería de ID (ID Lottery): el pueblo decide, bajo el concepto de Juez Ciudadano.</p>
         <p>Elige al pueblo. Cree en ti mismo. Eres más fuerte, mejor y más capaz que cualquier político.</p>
       </div>
+      <div class="qa-box">
+        <div class="qa-title">Preguntas Frecuentes (Q&A)</div>
+        <details>
+          <summary>Q1: ¿Cómo funciona la democracia por sorteo (Lotería de ID)?</summary>
+          <p>Mediante un sorteo aleatorio, transparente y verificable, se selecciona a ciudadanos comunes para formar una asamblea deliberativa. Tras revisar información neutral y variada, debaten y toman decisiones juntos. Al finalizar su mandato regresan a su vida diaria, sin presiones de reelección ni ataduras partidistas.</p>
+        </details>
+        <details>
+          <summary>Q2: ¿En qué se parece y se diferencia del sistema de Jueces Ciudadanos de Taiwán?</summary>
+          <p><strong>Similitud:</strong> Ambos eligen al azar a personas comunes libres de compromisos políticos, confiando en su sentido común y conciencia.</p>
+          <p><strong>Diferencia:</strong> Los Jueces Ciudadanos participan en juicios judiciales individuales; la Lotería de ID lleva ese mismo espíritu a las políticas públicas y la gobernanza, para que quienes viven las consecuencias participen directamente en las grandes decisiones.</p>
+        </details>
+      </div>
     </section>
+
+    <!-- 日本語版 -->
+    <section id="ja" class="card">
+      <h2>日本語版</h2>
+      <blockquote>
+        <p>「私たちが求めているのはとてもシンプルです。ただ幸せに暮らすことではないでしょうか？</p>
+        <p>ここ数十年、A党に投票すればB党が妨害し、利益を得るのはA党だけ。B党に変えればA党が妨害し、利益を得るのはB党だけ。どちらが勝っても得をするのは政党であり、苦しい結果を背負わされるのはいつも国民です。</p>
+        <p>政権交代をしても問題が解決せず、政党だけが潤うのなら、なぜ政党のしがらみがない私たち自身に権力を取り戻さないのでしょうか？</p>
+        <p>台湾の国民法官（日本の裁判員制度に似た制度）のように、ID抽選（市民参加）を通じて、ここに実際に暮らす普通の人々が重要な課題を一緒に決めるのです。あなた自身の常識と良心を信じてください。多くの場合、何が本当に良い生活なのか、あなたはどの政治家よりもよく知っています。」</p>
+      </blockquote>
+      <div class="manifesto-end">
+        <p>だからこそ、人類のより幸せな生活のために：政党はいらない、政党には投票しない。</p>
+        <p>ID Lottery（ID抽選）──市民が主役、国民法官のコンセプト。</p>
+        <p>市民を選ぼう。自分自身を信じよう。あなたはどんな政治家よりも強く、良く、優れています。</p>
+      </div>
+      <div class="qa-box">
+        <div class="qa-title">よくある質問（Q&A）</div>
+        <details>
+          <summary>Q1：抽選民主主義（ID Lottery）はどのように機能しますか？</summary>
+          <p>透明で改ざんできないランダムな抽選によって、有資格の市民の中から代表者を選び、市民議会のような意思決定の場を作ります。中立で多様な専門情報をもとに議論して決定を行い、任期が終われば元の市民生活へ戻ります。再選への執着や政党・団体の圧力から自由になります。</p>
+        </details>
+        <details>
+          <summary>Q2：台湾の「国民法官」制度との共通点と違いは何ですか？</summary>
+          <p><strong>共通点：</strong>政治的なしがらみのない普通の市民をランダムに選び、生活者の常識と良心を信頼して判断を委ねる点です。</p>
+          <p><strong>違い：</strong>国民法官は個別の「司法裁判」に参加しますが、ID Lotteryはその精神を「公共政策や統治」へと広げ、実際に生活の結果を受け止める市民が重要な意思決定に直接関わることを目指します。</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- QR Code 分享區塊 -->
+    <div class="qr-card">
+      <h2>掃描分享｜Scan to Share</h2>
+      <p>歡迎截圖、列印或放上簡報與貼文，邀請更多人一起認識 ID Lottery</p>
+      <img
+        src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https://u107207006.github.io/id-lottery/"
+        alt="ID Lottery 網頁 QR Code"
+      />
+      <a class="qr-url" href="https://u107207006.github.io/id-lottery/" target="_blank" rel="noopener">
+        https://u107207006.github.io/id-lottery/
+      </a>
+    </div>
 
     <footer>
       ID Lottery · 人民做主 · Citizen Judge Concept
